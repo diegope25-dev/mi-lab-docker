@@ -1,0 +1,8 @@
+{
+  "name": "Mi Lab Multi-Lenguaje",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "python-dev",
+  "workspaceFolder": "/app",
+  "runServices": ["python-dev", "node-dev"],
+  "shutdownAction": "stopCompose"
+}

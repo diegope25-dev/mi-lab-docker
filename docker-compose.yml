@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  python-dev:
+    image: python:3.12
+    container_name: python-dev
+    working_dir: /app
+    volumes:
+      - ./python-app:/app
+    command: sleep infinity
+
+  node-dev:
+    image: node:20
+    container_name: node-dev
+    working_dir: /app
+    volumes:
+      - ./node-app:/app
+    command: sleep infinity
